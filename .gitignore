@@ -1,0 +1,19 @@
+# Kaggle data and notebook outputs (download from Kaggle, see data/README.md)
+notebooks/*.csv
+notebooks/*.xlsx
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Office / Power BI temp files
+~$*
+*.tmp
+.~lock.*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
